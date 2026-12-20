@@ -28,5 +28,23 @@ if (required.Except(files).Any() || pub.Manifest.Errors.Any()) return "Invalid p
 await pub.PrePublish(default);
 if (pub.WorkshopTargetItemId!=id || !string.IsNullOrEmpty(pub.WorkshopWarning) || pub.WorkshopFileCount<79) return "PrePublish failed";
 if (!System.IO.File.Exists(System.IO.Path.Combine(dir,"publish.flag"))) return "Dry run OK";
+// The editor keeps the previous Steam description on updates. Set it on
+// the same Steam submission as the compiled content, after editor defaults.
+var flags=System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic;
+var submit=typeof(Editor.ProjectPublisher).GetProperty("WorkshopSubmit",flags);
+var original=(Delegate)submit.GetValue(pub);
+Func<ulong,string,bool,object,string,Task<ulong>> withDescription=async(target,path,micro,configure,note)=>{
+    if(target!=id || micro) throw new Exception("Unexpected Workshop target");
+    Action<object> setup=item=>{
+        ((Delegate)configure).DynamicInvoke(item);
+        var type=item.GetType();
+        type.GetMethod("SetDescription").Invoke(item,new object[]{desc});
+        type.GetMethod("SetPreviewImage").Invoke(item,new object[]{System.IO.Path.Combine(dir,"Cover.jpg")});
+    };
+    return await (Task<ulong>)original.DynamicInvoke(target,path,micro,setup,note);
+};
+submit.SetValue(pub,Delegate.CreateDelegate(submit.PropertyType,withDescription.Target,withDescription.Method));
 await pub.Publish(null,default);
-return pub.IsWorkshopUploaded && string.IsNullOrEmpty(pub.WorkshopWarning) ? "Published" : "Upload failed";
+if (!pub.IsWorkshopUploaded || !string.IsNullOrEmpty(pub.WorkshopWarning)) return "Upload failed";
+var remote=await Editor.ProjectPublisher.GetWorkshopItemInfoAsync(id);
+return remote.Description?.Replace("\r","").Trim()==desc.Replace("\r","") ? "Published" : "Description not verified";
