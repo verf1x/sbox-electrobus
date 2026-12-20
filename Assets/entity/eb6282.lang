@@ -1,0 +1,135 @@
+{
+  "@prefix": "eb6282",
+  "title": {
+    "en": "Electric Bus 6282",
+    "ru": "Электробус 6282"
+  },
+  "desc": {
+    "ru": "E — сесть, WASD — движение. Для настройки клавиш зажми Q и выбери значок автобуса справа вверху.",
+    "en": "Press E to sit and use WASD to drive. Hold Q and select the bus icon at the top right to change key bindings."
+  },
+  "drive": {
+    "en": "Drive",
+    "ru": "За руль"
+  },
+  "unit": {
+    "en": "km/h",
+    "ru": "км/ч"
+  },
+  "doors": {
+    "en": "DOORS",
+    "ru": "ДВЕРИ"
+  },
+  "camera": {
+    "en": "Camera",
+    "ru": "Камера"
+  },
+  "space": {
+    "en": "Space",
+    "ru": "Пробел"
+  },
+  "brake": {
+    "en": "Brake",
+    "ru": "Тормоз"
+  },
+  "exit": {
+    "en": "Exit",
+    "ru": "Выйти"
+  },
+  "open": {
+    "en": "Open",
+    "ru": "Открыты"
+  },
+  "opening": {
+    "en": "Opening",
+    "ru": "Открытие"
+  },
+  "closing": {
+    "en": "Closing",
+    "ru": "Закрытие"
+  },
+  "closed": {
+    "en": "Closed",
+    "ru": "Закрыты"
+  },
+  "close": {
+    "en": "Close doors",
+    "ru": "Закрыть двери"
+  },
+  "wait": {
+    "en": "Closing",
+    "ru": "Закрытие"
+  },
+  "release": {
+    "en": "Open doors",
+    "ru": "Открыть двери"
+  },
+  "stop": {
+    "en": "Stop for doors",
+    "ru": "Остановись"
+  },
+  "sit": {
+    "en": "Sit down",
+    "ru": "Сесть"
+  },
+  "bus": {
+    "en": "ELECTRIC BUS",
+    "ru": "ЭЛЕКТРОБУС"
+  },
+  "horn": {
+    "en": "Horn",
+    "ru": "Сигнал"
+  },
+  "beam": {
+    "en": "Lights",
+    "ru": "Фары"
+  },
+  "left": {
+    "en": "Left",
+    "ru": "Лево"
+  },
+  "right": {
+    "en": "Right",
+    "ru": "Право"
+  },
+  "both": {
+    "en": "Hazards",
+    "ru": "Аварийка"
+  },
+  "lowbeam": {
+    "en": "Low beam",
+    "ru": "Ближний свет"
+  },
+  "doorBind": {
+    "en": "Doors",
+    "ru": "Двери"
+  },
+  "leftBind": {
+    "en": "Left indicator",
+    "ru": "Левый поворотник"
+  },
+  "rightBind": {
+    "en": "Right indicator",
+    "ru": "Правый поворотник"
+  },
+  "shut": {
+    "en": "Doors closed",
+    "ru": "Двери закрыты"
+  },
+  "unlocked": {
+    "en": "Doors open",
+    "ru": "Двери открыты"
+  },
+  "controls": {
+    "en": "Bus controls",
+    "ru": "Управление электробусом"
+  },
+  "resetKeys": {
+    "en": "Reset keys",
+    "ru": "Сбросить клавиши"
+  },
+  "bindError": {
+    "en": "Choose a free letter or number.",
+    "ru": "Выбери свободную букву или цифру."
+  }
+}

@@ -1,0 +1,11 @@
+Layer0
+{
+ shader "standard.vfx"
+ F_RENDER_BACKFACES 1
+ F_TRANSLUCENT 1
+ TextureTranslucency "eb6282/opacity.png"
+ TextureColor "eb6282/eb9.png"
+ TextureNormal "materials/default/default_normal.tga"
+ TextureRoughness "materials/default/default_rough.tga"
+ TextureAmbientOcclusion "materials/default/default_ao.tga"
+}

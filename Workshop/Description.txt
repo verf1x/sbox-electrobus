@@ -1,0 +1,35 @@
+Это электробус.
+This is an electric bus.
+
+[h2]Как поехать[/h2]
+Зажми [b]Q[/b], открой «Сущности» и введи [b]6282[/b] в поиске. Поставь электробус на ровную площадку. Чтобы сесть за руль, подойди снаружи к лобовому стеклу и нажми [b]E[/b]. Чтобы поехать пассажиром, зайди в салон, наведи прицел на свободное кресло и нажми [b]E[/b]. В салоне 33 пассажирских места.
+
+[b]W[/b] — газ, [b]A / D[/b] — руль, [b]S[/b] — торможение и задний ход, [b]пробел[/b] — тормоз.
+[b]O[/b] — открыть или закрыть все три двери. Сначала полностью остановись. Чтобы тронуться, дождись закрытия дверей.
+[b]J / L[/b] — поворотники, [b]K[/b] — аварийка, [b]P[/b] — фары, [b]H[/b] — сигнал.
+[b]I[/b] — вид из кабины или снаружи, [b]E[/b] — встать.
+
+[h3]Как поставить автобус для декорации[/h3]
+[b]Q → Списки создания → Электробус 6282[/b]. Здесь лежит исходная модель с закрытыми дверями. Её можно закрепить физганом. Проп и управляемый электробус отключаются вместе с аддоном.
+
+[h3]Как поменять клавиши[/h3]
+Зажми [b]Q[/b] и нажми на значок автобуса в правом верхнем углу. Нажми на текущую клавишу напротив нужного действия, затем на свободную букву или цифру. Настройки сохраняются автоматически. Кнопка «Сбросить клавиши» возвращает стандартные назначения. Движение, тормоз и посадка настраиваются в самой игре.
+
+[h2]How to drive[/h2]
+Hold [b]Q[/b], open Entities and search for [b]6282[/b]. Spawn the bus on level ground. Stand outside by the windshield and press [b]E[/b] to take the wheel. To ride as a passenger, step inside, aim at an empty seat and press [b]E[/b]. There are 33 passenger seats.
+
+[b]W[/b] to accelerate, [b]A / D[/b] to steer, [b]S[/b] to slow down and reverse, [b]Space[/b] to brake.
+[b]O[/b] opens or closes all three doors. Come to a full stop first. Wait for the doors to close before driving off.
+[b]J / L[/b] for turn signals, [b]K[/b] for hazards, [b]P[/b] for headlights, [b]H[/b] for the horn.
+[b]I[/b] switches between the cab and third-person view. Press [b]E[/b] to leave your seat.
+
+[h3]Parked bus prop[/h3]
+Open [b]Q → Spawnlists → Electric Bus 6282[/b] for the original model with the doors closed. Use the physics gun to freeze it in place. Disabling the addon turns off both the prop and the drivable bus.
+
+[h3]How to change the keys[/h3]
+Hold [b]Q[/b] and click the bus icon in the top right corner. Click the current key next to an action, then press an unused letter or number. Changes are saved automatically. Click “Reset keys” to restore the defaults. Movement, braking and use are bound in the game's own settings.
+
+[h3]Модель / Model[/h3]
+[url=https://sketchfab.com/3d-models/6f3dabb9c1ae4ff0a7188faaa727f182]Электробус «московский транспорт»[/url] — Getera, Sketchfab · [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url]
+Для s&box изменены масштаб и материалы, переделана кабина, добавлены подвижные двери, колёса и руль.
+Rescaled for s&box with updated materials, a rebuilt cab, animated doors, wheels and steering wheel.

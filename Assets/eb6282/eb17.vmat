@@ -1,0 +1,11 @@
+Layer0
+{
+ shader "standard.vfx"
+ F_UNLIT 1
+ F_RENDER_BACKFACES 1
+ TextureColor "eb6282/eb8.png"
+ g_vColorTint "[2.5 1.3 1.2 1]"
+ TextureNormal "materials/default/default_normal.tga"
+ TextureRoughness "materials/default/default_rough.tga"
+ TextureAmbientOcclusion "materials/default/default_ao.tga"
+}

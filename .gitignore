@@ -1,0 +1,33 @@
+# Editor files
+.vs/*
+.vscode/*
+*.csproj
+obj
+bin
+Properties/*
+code/Properties/*
+*launchSettings.json
+*.sln
+*.slnx
+*idea
+
+# Asset files
+.sbox/*
+*.generated.*
+*.*_c
+!*.shader_c
+*.los
+*.vpk
+
+# Exported / standalone games
+Exports/
+
+Tools/node_modules/
+Tools/m*.png
+Tools/groups.txt
+Tools/info.txt
+
+*.scene_d
+Tools/seats.tmp
+.publish/
+

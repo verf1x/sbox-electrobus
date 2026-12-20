@@ -1,0 +1,19 @@
+{
+  "Title": "Electrobus",
+  "Type": "addon",
+  "Org": "local",
+  "OrgTitle": null,
+  "Ident": "electrobus",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": "/eb6282/control*.png\n/eb6282/doors*.png\n/eb6282/speed*.png\n/eb6282/electrobus_6282.vmdl\n/spawnlists/eb6282.spawn",
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "Metadata": {
+    "StartupScene": "scenes/testing_scene.scene",
+    "ParentPackage": "facepunch.sandbox"
+  }
+}

@@ -1,0 +1,3864 @@
+{
+  "RootObject": {
+    "__guid": "dd7cd2d2-2af4-539c-6f83-e2b249a61c0e",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "electrobus",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+      {
+        "__type": "Sandbox.ModelRenderer",
+        "__guid": "a6e2cdde-6088-daed-4e80-71a61c46c836",
+        "__enabled": true,
+        "Flags": 0,
+        "Model": "eb6282/body.vmdl",
+        "Tint": "1,1,1,1"
+      },
+      {
+        "__type": "Sandbox.Rigidbody",
+        "__guid": "68369c11-7323-c266-82be-f5865ed120a5",
+        "__enabled": true,
+        "Flags": 0,
+        "AngularDamping": 1.6,
+        "EnableImpactDamage": true,
+        "EnhancedCcd": true,
+        "Gravity": true,
+        "GravityScale": 1,
+        "ImpactDamage": 0,
+        "LinearDamping": 0,
+        "Locking": {
+          "X": false,
+          "Y": false,
+          "Z": false,
+          "Pitch": false,
+          "Yaw": false,
+          "Roll": false
+        },
+        "MassCenterOverride": "0,0,31",
+        "MassOverride": 12000,
+        "MinImpactDamageSpeed": 500,
+        "MotionEnabled": true,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "OverrideMassCenter": true,
+        "RigidbodyFlags": 0,
+        "StartAsleep": false
+      },
+      {
+        "__type": "ElectrobusDrive",
+        "__guid": "581b886a-2cac-d2a6-a1cf-ac0e7637450d",
+        "__enabled": true,
+        "Flags": 0
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "837c872d-e584-b0ab-65a0-74d2393be2ec",
+        "__enabled": true,
+        "Flags": 0,
+        "Center": "-3,0,13",
+        "Scale": "457,92,4",
+        "Friction": 0.3,
+        "Elasticity": 0
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "2765fe9f-4382-752e-1d29-6d992088af14",
+        "__enabled": true,
+        "Flags": 0,
+        "Center": "-3,0,114",
+        "Scale": "450,91,16",
+        "Friction": 0.3,
+        "Elasticity": 0
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "028aaaa0-5753-05d3-30a8-5cc8634f37bb",
+        "__enabled": true,
+        "Flags": 0,
+        "Center": "-3,46,61",
+        "Scale": "457,2,94",
+        "Friction": 0.3,
+        "Elasticity": 0
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "3c051922-40f4-a33c-0f99-5a83543b30d4",
+        "__enabled": true,
+        "Flags": 0,
+        "Center": "-233,0,61",
+        "Scale": "3,92,94",
+        "Friction": 0.3,
+        "Elasticity": 0
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "82233c37-d917-5254-140b-5ec95a5dde8c",
+        "__enabled": true,
+        "Flags": 0,
+        "Center": "-211,-46,61",
+        "Scale": "40,2,94",
+        "Friction": 0.3,
+        "Elasticity": 0
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "69bec1c9-11e8-c3e1-c545-d1e26586f0a5",
+        "__enabled": true,
+        "Flags": 0,
+        "Center": "-84,-46,61",
+        "Scale": "106,2,94",
+        "Friction": 0.3,
+        "Elasticity": 0
+      },
+      {
+        "__type": "Sandbox.BoxCollider",
+        "__guid": "207a0270-3e25-e574-1595-bc98f51dd943",
+        "__enabled": true,
+        "Flags": 0,
+        "Center": "91,-46,61",
+        "Scale": "136,2,94",
+        "Friction": 0.3,
+        "Elasticity": 0
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "27a3bfe3-c546-4f3c-9a9a-a6ef27bc2d06",
+        "__version": 2,
+        "Name": "Driver chair",
+        "Position": "0,0,0",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "14cab6fc-f6a8-4466-f78b-18d8c8d48bf8",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "b9ed7b5a-4cb5-99c6-d2c2-ee379ce28e19"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "1d6a93c9-0818-a05d-5140-4f5d867202db"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.drive",
+            "TooltipIcon": "directions_bus",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "d488beb5-99dc-0def-9a75-754605e9aca4",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "224,0,61",
+            "Scale": "3,92,94",
+            "Friction": 0.3,
+            "Elasticity": 0
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "194380ff-3bab-4228-cdb1-eb8f149c6d9c",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "219,-46,61",
+            "Scale": "12,2,94",
+            "Friction": 0.3,
+            "Elasticity": 0
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "4012ef0c-2dc5-4bff-8540-4e3a08bc024b",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "186,24,40",
+            "Scale": "18,18,6",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "b9ed7b5a-4cb5-99c6-d2c2-ee379ce28e19",
+            "__version": 2,
+            "Name": "seat",
+            "Position": "187,24.5,20",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "1d6a93c9-0818-a05d-5140-4f5d867202db",
+            "__version": 2,
+            "Name": "eyes",
+            "Position": "180,24.5,68",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "d46c6624-70cd-b931-c128-467511bd42e3",
+            "__version": 2,
+            "Name": "exit",
+            "Position": "186,-80,4",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "23626579-1cc4-6f34-b24d-aadef332b0d4",
+            "__version": 2,
+            "Name": "exit2",
+            "Position": "193,83,5",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "3fba8ddb-1528-4e36-a7fa-477314ef33c0",
+        "__version": 2,
+        "Name": "Door0_-1",
+        "Position": "-177.13,-45.67,53.94",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "3ce0ebb7-2cc4-a3d2-5b1f-e62093380bc7",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/door0a.vmdl",
+            "Tint": "1,1,1,1"
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "db19861f-202d-d3bf-a14e-5f687379a934",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,0",
+            "Scale": "26,3,78",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "96857f8d-1003-592c-4494-09294797294c",
+        "__version": 2,
+        "Name": "Door0_1",
+        "Position": "-150.75,-45.67,53.94",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "c53b87ce-1836-209d-af61-4e7619f3c44b",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/door0b.vmdl",
+            "Tint": "1,1,1,1"
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "f6c43543-8e7a-e3e6-d438-145d592aeac2",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,0",
+            "Scale": "26,3,78",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "d7eb054b-b89b-917e-897c-4bbf67ec9d25",
+        "__version": 2,
+        "Name": "Door1_-1",
+        "Position": "-16.91,-45.67,53.94",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "f172eb83-4b9f-fa8e-4544-a4f24f3380a1",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/door1a.vmdl",
+            "Tint": "1,1,1,1"
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "c2c260cd-876e-416f-bea0-718a095dd50a",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,0",
+            "Scale": "26,3,78",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "03ef1f39-fae6-6911-0e09-e8b78ade0bea",
+        "__version": 2,
+        "Name": "Door1_1",
+        "Position": "9.469999,-45.67,53.94",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "25f1c3d2-903a-b7f4-f449-f608f5fc4830",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/door1b.vmdl",
+            "Tint": "1,1,1,1"
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "e807739d-18e4-b68f-18bd-61506d535c09",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,0",
+            "Scale": "26,3,78",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "0268f0f0-e184-a58a-4e03-820d216ed6a0",
+        "__version": 2,
+        "Name": "Door2_-1",
+        "Position": "173.06999,-45.67,53.94",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "8e89b227-033a-3f63-5f26-8cdae798d5fc",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/door2a.vmdl",
+            "Tint": "1,1,1,1"
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "14dc6361-1452-4ff5-9bbd-80feb2ed8113",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,0",
+            "Scale": "26,3,78",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "2ee4260b-564a-225e-b95c-a15365dfec21",
+        "__version": 2,
+        "Name": "Door2_1",
+        "Position": "199.45,-45.67,53.94",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "0232261d-7dfc-9b9d-d612-fb9ddd9d5a32",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/door2b.vmdl",
+            "Tint": "1,1,1,1"
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "f7b9a4f6-0e85-5714-eade-5795c8eafec6",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,0",
+            "Scale": "26,3,78",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "0d6870b9-96e6-72d0-fc2b-eb913254c555",
+        "__version": 2,
+        "Name": "WheelRearRight",
+        "Position": "-100.55,-35.43,19.88",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "2bf11eb4-9ed0-cb72-f8a9-8882be4636ee",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/rearr.vmdl",
+            "Tint": "1,1,1,1"
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "23654492-8ad5-449d-525f-3fb62c4581c2",
+        "__version": 2,
+        "Name": "WheelRearLeft",
+        "Position": "-100.55,35.43,19.88",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "847b485c-5d14-f0d4-3a08-f81417fae34a",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/rearl.vmdl",
+            "Tint": "1,1,1,1"
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "53e674f4-187e-1f49-c2df-1c6a0482a13a",
+        "__version": 2,
+        "Name": "WheelFrontRight",
+        "Position": "121.77,-38.62,19.88",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "27c1c005-5fd7-b251-4c56-5d38a0dacad2",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/frontr.vmdl",
+            "Tint": "1,1,1,1"
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "690d2de6-e0b0-dfb9-5134-3305f5ff5851",
+        "__version": 2,
+        "Name": "WheelFrontLeft",
+        "Position": "121.77,36.97,19.88",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "fe320aa8-6e80-62c2-08f8-49f4ef85a018",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/frontl.vmdl",
+            "Tint": "1,1,1,1"
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "975a7018-e48a-cded-5460-e57d7abba3b0",
+        "__version": 2,
+        "Name": "Steering",
+        "Position": "201,24.5,47.6",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "4dd0c86a-801a-5b12-779d-175fbb3a96a7",
+            "__enabled": true,
+            "Flags": 0,
+            "Model": "eb6282/rudder.vmdl",
+            "Tint": "1,1,1,1"
+          }
+        ],
+        "Children": []
+      },
+      {
+        "__guid": "8bcee092-6c0f-4e08-9c69-2e65036f55ac",
+        "__version": 2,
+        "Name": "Passenger 1",
+        "Position": "-154.89,37.16,45.94",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "65a91467-eb61-4824-9bdd-19a9f4a8e8f0",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "fa499492-caf0-49ed-bb78-c906c354cbec"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "98ecb2ab-3397-4936-b397-78f7419834fd"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "1452bd06-6557-49b9-a0ce-624b78c2d2b0"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "976e4ad1-08e0-4b66-b2cc-3b5e869591b6",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "fa499492-caf0-49ed-bb78-c906c354cbec",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "98ecb2ab-3397-4936-b397-78f7419834fd",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "1452bd06-6557-49b9-a0ce-624b78c2d2b0",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-37.16,-29.94",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "88f79af9-3757-48be-8c59-463e7cf6476f",
+        "__version": 2,
+        "Name": "Passenger 2",
+        "Position": "63.59,21.01,31.69",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "6a265d37-dbbd-4f30-855b-ac75b5b944d7",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "90e32343-9949-44ff-9733-40e38427b1df"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "76652812-98d0-4d61-bc6d-03f40e27635d"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "8ae03d42-eb31-4faf-b28e-a393e6511ba4"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "01dabc36-fa3c-44ef-a5f9-dbf605c16832",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "90e32343-9949-44ff-9733-40e38427b1df",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "76652812-98d0-4d61-bc6d-03f40e27635d",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "8ae03d42-eb31-4faf-b28e-a393e6511ba4",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,21.01,-15.69",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "8edb6adc-57a3-47df-aae0-6c212fc9806f",
+        "__version": 2,
+        "Name": "Passenger 3",
+        "Position": "-154.89,21.37,45.94",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "e0722fad-d925-410c-b539-0e6aafae528c",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "fda40bb9-38df-4ebf-93e4-6b18c99ecaa0"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "21281285-d86d-4169-8d03-fbef42bba6bf"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "6eb6167c-56be-4e72-8d0f-ede51f9858a2"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "d49d2978-325e-4128-8f92-22843b52b96d",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "fda40bb9-38df-4ebf-93e4-6b18c99ecaa0",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "21281285-d86d-4169-8d03-fbef42bba6bf",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "6eb6167c-56be-4e72-8d0f-ede51f9858a2",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-21.37,-29.94",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "e645ba15-1bd0-4bb0-a437-ac2694192f9c",
+        "__version": 2,
+        "Name": "Passenger 4",
+        "Position": "-182.57,37.16,45.88",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "f1c37eb4-b471-4051-8712-1469a2c1da06",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "292b1eda-0583-4a50-a947-1575f5687736"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "714555e6-fe56-4c23-9847-9e8d0334562b"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "ae15e242-9d90-4960-8d9e-6792b52297d5"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "a9e06afe-16a1-4bfb-8de1-bb3620a5f281",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "292b1eda-0583-4a50-a947-1575f5687736",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "714555e6-fe56-4c23-9847-9e8d0334562b",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "ae15e242-9d90-4960-8d9e-6792b52297d5",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-37.16,-29.88",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "ecd3597f-2c72-40d9-99f5-c32938a77671",
+        "__version": 2,
+        "Name": "Passenger 5",
+        "Position": "-182.57,21.37,45.88",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "0b1da2f6-f63b-4870-91cd-1d9bca0cb390",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "28f9951c-408a-4bdf-8fad-259aac95a494"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "cdf8e1bd-5f20-41d0-83ac-51aca3005ca8"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "da9989cd-8697-43ef-af3d-ce0b8708e12e"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "b8d96214-5e4d-41f8-8a97-716a1199da2b",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "28f9951c-408a-4bdf-8fad-259aac95a494",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "cdf8e1bd-5f20-41d0-83ac-51aca3005ca8",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "da9989cd-8697-43ef-af3d-ce0b8708e12e",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-21.37,-29.88",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "0bca4c33-5ce7-4449-83f4-9c40a79ceede",
+        "__version": 2,
+        "Name": "Passenger 6",
+        "Position": "-212.63,33.74,48.8",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "80987ca9-e2bf-4783-b774-41437be794c5",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "0130e2b9-0942-4309-8234-3170d4c0caa5"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "0a30ca7c-628b-43b5-ad1e-14da9433de98"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "e0e1934c-1402-4c99-99f8-5a2f98bf13cb"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "ac430a22-6657-4e2b-aeee-0d2b9e66e80e",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "0130e2b9-0942-4309-8234-3170d4c0caa5",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "0a30ca7c-628b-43b5-ad1e-14da9433de98",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "e0e1934c-1402-4c99-99f8-5a2f98bf13cb",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-33.74,-32.8",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "b891389f-6dda-4f69-819a-a106d52e3798",
+        "__version": 2,
+        "Name": "Passenger 7",
+        "Position": "-212.63,17.07,48.8",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "4a08073d-cde3-44fe-9539-559d58d97e7f",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "a385ee11-9b3b-48f7-90cf-3fe97ece587f"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "8995c6a1-1bd8-488f-9dbb-8a79fdb8c9d3"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "80f94934-4c5b-4822-bd43-674fab20f636"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "8e7afe2b-ff2b-4ebd-a09d-85332be539bf",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "a385ee11-9b3b-48f7-90cf-3fe97ece587f",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "8995c6a1-1bd8-488f-9dbb-8a79fdb8c9d3",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "80f94934-4c5b-4822-bd43-674fab20f636",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-17.07,-32.8",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "ff5c4710-8d33-41c4-bb2c-134f3ed7b872",
+        "__version": 2,
+        "Name": "Passenger 8",
+        "Position": "-212.63,0.1,48.8",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "c8ed3039-70c9-458c-b5c6-586f0ef3e6b6",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "fc57cb96-a4a2-46fe-8219-eddfb860ea1f"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "95ef10ab-dd1d-4d0a-9043-773fe3457a6b"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "6ea30fe4-5f6e-42d8-898a-066551cb5858"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "69228a8d-6c55-4fef-bdc0-aa464ca21825",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "fc57cb96-a4a2-46fe-8219-eddfb860ea1f",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "95ef10ab-dd1d-4d0a-9043-773fe3457a6b",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "6ea30fe4-5f6e-42d8-898a-066551cb5858",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-0.1,-32.8",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "e616679f-2f81-4cd7-89e9-80c340147d1a",
+        "__version": 2,
+        "Name": "Passenger 9",
+        "Position": "-212.63,-16.57,48.8",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "3af01c96-2ceb-461a-847d-a24e25349f12",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "0b225200-e757-456c-b697-3cfdd513ef72"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "802315a2-2a74-4f5f-b84c-b8eac2f90bed"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "62d439f5-accd-4ba3-8ac6-b73ebb8ae5c2"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "c68bd2d5-b088-480e-bf42-3d5787601ff3",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "0b225200-e757-456c-b697-3cfdd513ef72",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "802315a2-2a74-4f5f-b84c-b8eac2f90bed",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "62d439f5-accd-4ba3-8ac6-b73ebb8ae5c2",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,16.57,-32.8",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "2c90d149-8c0c-429f-bc55-e71552296941",
+        "__version": 2,
+        "Name": "Passenger 10",
+        "Position": "-212.63,-33.45,48.8",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "41bfe88a-4d8c-4de8-99ba-241f1f805a8e",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "3ca83b6f-bb18-4249-8edc-9645f1ac510b"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "9be8f8d0-7341-41e4-8f76-bec7aab5ff6d"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "7a3f11fd-64d2-4633-911e-7f5db1823870"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "4f8936d1-d0c2-42b7-9b50-e0b5b1ba8cc4",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "3ca83b6f-bb18-4249-8edc-9645f1ac510b",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "9be8f8d0-7341-41e4-8f76-bec7aab5ff6d",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "7a3f11fd-64d2-4633-911e-7f5db1823870",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,33.45,-32.8",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "998a88b6-77df-44a3-8a0a-347fa723d0c9",
+        "__version": 2,
+        "Name": "Passenger 11",
+        "Position": "-86.33,37.16,45.95",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "ccc35fd8-61d4-42f1-8957-0ca0898b3695",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "e68436b1-4138-4d7c-bfb5-039c0aedc1ab"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "69dfaa36-6cf6-443a-9391-96ab49e9aa21"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "5b6dafaf-a2d9-443b-b23f-ff69d91450da"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "ed9b74d8-3f05-4f67-a833-279fe5b23d1e",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "e68436b1-4138-4d7c-bfb5-039c0aedc1ab",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "69dfaa36-6cf6-443a-9391-96ab49e9aa21",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "5b6dafaf-a2d9-443b-b23f-ff69d91450da",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-37.16,-29.95",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "8ea6c5d4-4bf7-4b1f-97c3-ad1416676a99",
+        "__version": 2,
+        "Name": "Passenger 12",
+        "Position": "-86.33,21.37,45.95",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "1ba66d4a-26b7-4ab9-a474-6a13cdd69c8b",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "192cd845-ea2f-41ea-a5ab-1c0692d4aaed"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "1e20c335-9104-462b-83a2-f2cafbcfac47"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "9a40800a-c41b-4a52-953f-0088c7c1c5c7"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "0a157a8d-1b29-4543-8339-80ed82edd240",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "192cd845-ea2f-41ea-a5ab-1c0692d4aaed",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "1e20c335-9104-462b-83a2-f2cafbcfac47",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "9a40800a-c41b-4a52-953f-0088c7c1c5c7",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-21.37,-29.95",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "c0f9b73f-c548-4464-b0bf-7b79f9f42f4a",
+        "__version": 2,
+        "Name": "Passenger 13",
+        "Position": "-56.94,37.16,31.53",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "95f8c186-0b97-4cb9-822f-778e5f3dd654",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "f415defb-f8b4-488b-8f53-22663952b6c5"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "f9cde282-5ef5-4eb4-a1a8-7a7bd42fecd6"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "24137be7-e662-4ebc-8cca-729a263667bc"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "308be32b-717e-4a8f-9c3d-9892a2701b9b",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "f415defb-f8b4-488b-8f53-22663952b6c5",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "f9cde282-5ef5-4eb4-a1a8-7a7bd42fecd6",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "24137be7-e662-4ebc-8cca-729a263667bc",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-37.16,-15.53",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "086021f6-b7c8-4282-84dc-a87996b18052",
+        "__version": 2,
+        "Name": "Passenger 14",
+        "Position": "-56.94,21.37,31.53",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "51f1c01d-a1ee-44ab-a3f6-e9df15187ef4",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "cb5bf998-de11-4dc0-a8de-8689c16a7978"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "149c63d7-e197-491a-a92f-b188d749bb18"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "750b9473-67de-4828-960e-52982a0085d6"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "3b2d49f9-17e2-486d-a752-f0da96e4cabb",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "cb5bf998-de11-4dc0-a8de-8689c16a7978",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "149c63d7-e197-491a-a92f-b188d749bb18",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "750b9473-67de-4828-960e-52982a0085d6",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-21.37,-15.53",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "5a70c11b-1ef9-42a5-927f-81cd9c57d5f0",
+        "__version": 2,
+        "Name": "Passenger 15",
+        "Position": "-56.94,-21.08,31.53",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "cc50453c-7fec-409a-b924-727a14b40e38",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "0830d32a-7dcc-4714-9810-943b9b59a154"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "327675fc-cea1-4faf-a1ea-2b9e70043f7c"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "9c270d50-043d-4a6b-9494-31509f1f7a49"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "8e604134-8867-47d4-aa22-995aeafb7a50",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "0830d32a-7dcc-4714-9810-943b9b59a154",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "327675fc-cea1-4faf-a1ea-2b9e70043f7c",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "9c270d50-043d-4a6b-9494-31509f1f7a49",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,21.08,-15.53",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "1d87ef51-5de4-4312-8eb2-f352df490742",
+        "__version": 2,
+        "Name": "Passenger 16",
+        "Position": "-56.94,-36.87,31.53",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "9a1aae7f-eb0b-4aef-826a-4e19078b32f0",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "c9b5944c-fa46-4de3-8c90-ae8fe097606a"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "89a2f1c2-7a95-438d-bdbb-1ba503496f29"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "69d774a8-64d5-46e9-b00d-7ab233e96071"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "97989fae-347e-4771-b76a-c9cf49b424e6",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "c9b5944c-fa46-4de3-8c90-ae8fe097606a",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "89a2f1c2-7a95-438d-bdbb-1ba503496f29",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "69d774a8-64d5-46e9-b00d-7ab233e96071",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,36.87,-15.53",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "81665d0e-378a-4187-989c-9ad90736d173",
+        "__version": 2,
+        "Name": "Passenger 17",
+        "Position": "-86.57,-21.08,45.95",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "bf4a5c79-7847-40af-8c06-0e2ed2a07380",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "d18297a4-6c27-47be-a1fe-149339748cfd"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "4833c164-6d26-4ca1-80c3-bbc825398b52"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "c7ae2102-fb64-4caf-a42a-fb937f08fc5f"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "b35f5a65-0255-4c86-9cf6-3eb790a5b9ce",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "d18297a4-6c27-47be-a1fe-149339748cfd",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "4833c164-6d26-4ca1-80c3-bbc825398b52",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "c7ae2102-fb64-4caf-a42a-fb937f08fc5f",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,21.08,-29.95",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "ecdeaf47-3844-464c-b94d-52d58311fba7",
+        "__version": 2,
+        "Name": "Passenger 18",
+        "Position": "-86.57,-36.87,45.95",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "4bda40ff-b0c6-45d5-bbfe-1c7dbc1a58ae",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "a200a86e-8a8c-4559-9bb6-0326afa9912e"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "90526424-646b-4a24-ae1a-ab0154683123"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "c8cc05bf-8e19-44e8-9745-071ff15d7cf9"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "3529cfce-1959-476b-a2c3-587d9105d058",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "a200a86e-8a8c-4559-9bb6-0326afa9912e",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "90526424-646b-4a24-ae1a-ab0154683123",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "c8cc05bf-8e19-44e8-9745-071ff15d7cf9",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,36.87,-29.95",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "8ffb3a0a-0be2-495f-acec-86faee7985e0",
+        "__version": 2,
+        "Name": "Passenger 19",
+        "Position": "-114.7,-36.87,45.97",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "c03e6702-414a-4ff8-ba24-e1e340737751",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "e7a38a98-f000-49ed-a351-d932b51bc0c4"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "d7de0c46-1832-4a01-97d0-bcc315de5bf8"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "56f0f14d-76f3-4400-aca1-0b8914987c4a"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "4fd0569d-3103-4dd8-a7cb-77b029d15abd",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "e7a38a98-f000-49ed-a351-d932b51bc0c4",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "d7de0c46-1832-4a01-97d0-bcc315de5bf8",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "56f0f14d-76f3-4400-aca1-0b8914987c4a",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-36.87,-29.97",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "de41950a-b90e-4656-9e61-3b0301253f03",
+        "__version": 2,
+        "Name": "Passenger 20",
+        "Position": "-114.7,-21.08,45.97",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "dfea60c0-8fe1-40d5-8e13-2c92caa34cee",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "1b2e1299-659d-4b0b-ad35-c798a485fcba"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "f9a924db-2d69-4e38-9dba-fefdbac946a8"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "565580f9-8bb5-4f5b-8917-5b7b77811577"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "dc31222b-230c-496e-a266-b1fcd7fc8de8",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "1b2e1299-659d-4b0b-ad35-c798a485fcba",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "f9a924db-2d69-4e38-9dba-fefdbac946a8",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "565580f9-8bb5-4f5b-8917-5b7b77811577",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-21.08,-29.97",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "d3a42e79-6c1a-44e1-a636-164afa25623c",
+        "__version": 2,
+        "Name": "Passenger 21",
+        "Position": "-114.7,21.41,45.97",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "924e89d1-4c82-4354-893a-f38a365e3b9f",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "282554da-385d-40ae-b552-81c64596fdb5"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "214effa4-05c4-4c7b-b0b1-0c7fc5093819"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "b5feba84-223d-47e0-82f9-bc0295c6a895"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "7bf07c71-2dae-4825-bf6e-8f6c1ea90cf6",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "282554da-385d-40ae-b552-81c64596fdb5",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "214effa4-05c4-4c7b-b0b1-0c7fc5093819",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "b5feba84-223d-47e0-82f9-bc0295c6a895",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,21.41,-29.97",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "f5bf7c2a-d23c-4b52-9e92-55c1f2ea98b7",
+        "__version": 2,
+        "Name": "Passenger 22",
+        "Position": "-114.7,37.19,45.97",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "30b53a7f-c130-4998-a96f-6a395515366c",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "b59897e6-88ee-4f05-b865-25f37393d8a5"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "896c3fdb-31e9-4473-8a23-95e9310f4041"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "b66a0b5e-a8e0-449b-8d3a-709e5f03bcb5"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "650dbe5e-040b-4607-bff1-f7a75b71af05",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "b59897e6-88ee-4f05-b865-25f37393d8a5",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "896c3fdb-31e9-4473-8a23-95e9310f4041",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "b66a0b5e-a8e0-449b-8d3a-709e5f03bcb5",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,37.19,-29.97",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "9a3185eb-1576-4d9d-820a-8bb787bb3061",
+        "__version": 2,
+        "Name": "Passenger 23",
+        "Position": "133.99,37.16,46.52",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "26363f1c-c1e0-4970-a169-9437623d3786",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "51184717-cd3d-4ca4-82da-0aa59ba741f0"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "be2f49ba-2dfd-4c5c-98dd-e5b4032dca95"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "9a285d68-5665-4aab-a797-7df603f7b07a"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "fca8e1d9-2c4d-4fe2-a922-fcc64ddc7a2c",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "51184717-cd3d-4ca4-82da-0aa59ba741f0",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "be2f49ba-2dfd-4c5c-98dd-e5b4032dca95",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "9a285d68-5665-4aab-a797-7df603f7b07a",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-37.16,-30.52",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "0084a7b3-e94d-4b7d-b3db-516e29988c8c",
+        "__version": 2,
+        "Name": "Passenger 24",
+        "Position": "133.99,21.37,46.52",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "98759232-5541-4edf-8cea-894b6fc5f6ac",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "32c83c2c-ec49-4fa1-80d0-06df5fc75e4e"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "46a145a0-49a2-43f4-b549-3f8b999293e3"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "ed1c389d-d849-4dae-9193-0aebab277e6f"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "63ccf7b9-64ba-4de2-ba4f-a150fb1016d8",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "32c83c2c-ec49-4fa1-80d0-06df5fc75e4e",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "46a145a0-49a2-43f4-b549-3f8b999293e3",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "ed1c389d-d849-4dae-9193-0aebab277e6f",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-21.37,-30.52",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "75ebc6b8-fac1-4708-8a33-b1c2cdae6067",
+        "__version": 2,
+        "Name": "Passenger 25",
+        "Position": "133.99,-20.82,46.52",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "1fb0eeed-f6a5-4363-a2c9-1ffc2c37723d",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "126f5fce-a9f0-48bc-9dfe-c24488bf4107"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "ddd9597d-4055-4026-90fb-455d07a6a4a9"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "06698ac5-0d6a-4bac-abc4-4097e5a07b68"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "d7ae283a-ac53-4eab-8cb9-81f22a2d3c73",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "126f5fce-a9f0-48bc-9dfe-c24488bf4107",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "ddd9597d-4055-4026-90fb-455d07a6a4a9",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "06698ac5-0d6a-4bac-abc4-4097e5a07b68",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,20.82,-30.52",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "c7441add-2192-477d-9120-45387b52dbc0",
+        "__version": 2,
+        "Name": "Passenger 26",
+        "Position": "133.99,-36.6,46.52",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "ef0ddd8b-dac5-40a5-b010-9afe85b3a4b7",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "c9f8106f-d486-4eea-8af7-49fac4c2e676"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "41c17b0e-9ee8-4ccc-b40c-30c80ee60961"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "c420cdf9-35f2-464f-a044-f1ac1b11bce2"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "c28ac484-372c-4996-8814-9782d140c5e9",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "c9f8106f-d486-4eea-8af7-49fac4c2e676",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "41c17b0e-9ee8-4ccc-b40c-30c80ee60961",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "c420cdf9-35f2-464f-a044-f1ac1b11bce2",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,36.6,-30.52",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "3212e7e6-eacb-4d86-87b7-4600eb051cbd",
+        "__version": 2,
+        "Name": "Passenger 27",
+        "Position": "38.52,-21.29,31.69",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "d6b22726-71e9-40ae-966a-f58e3cafb76e",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "7070daca-034b-47be-b537-3ea144acf8b4"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "ca1d8135-de44-409f-9498-3568edd3e6b3"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "6f7be234-69c0-467e-8c28-83eac1d11e7d"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "177d0f36-54a0-4f5a-935a-a806f505a797",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "7070daca-034b-47be-b537-3ea144acf8b4",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "ca1d8135-de44-409f-9498-3568edd3e6b3",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "6f7be234-69c0-467e-8c28-83eac1d11e7d",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,21.29,-15.69",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "924cab24-aa49-4e95-9711-c8d8c4ddc7c2",
+        "__version": 2,
+        "Name": "Passenger 28",
+        "Position": "38.52,-37.07,31.69",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "9d7a37f6-0419-4dca-a7c1-071287553719",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "0421771c-fccf-4eea-9600-5dd1df4802ea"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "2ee4cc6d-30c7-4dc8-8706-cb4884ecda0d"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "d35bd69f-fad8-40f8-ab0a-fe5e2183ce89"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "6d052957-833e-4482-becb-6c5d27975272",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "0421771c-fccf-4eea-9600-5dd1df4802ea",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "2ee4cc6d-30c7-4dc8-8706-cb4884ecda0d",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "d35bd69f-fad8-40f8-ab0a-fe5e2183ce89",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,37.07,-15.69",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "6141e313-f234-43a8-a939-b9cfd294259e",
+        "__version": 2,
+        "Name": "Passenger 29",
+        "Position": "109.4,-36.69,46.52",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "46c841aa-e864-412d-99e6-bbce226f82e7",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "be2d4217-171e-4bb5-9186-15c7838d58d5"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "eaaed49b-3ccb-4548-a954-8e335fba105a"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "3d3cb1f4-027c-48a5-a278-b53cba3d6c61"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "bfe2318c-de43-4f7a-9611-5719a9ac2ecd",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "be2d4217-171e-4bb5-9186-15c7838d58d5",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "eaaed49b-3ccb-4548-a954-8e335fba105a",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "3d3cb1f4-027c-48a5-a278-b53cba3d6c61",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-36.69,-30.52",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "7bc1e175-1354-423f-9eea-50bb1b14ec7a",
+        "__version": 2,
+        "Name": "Passenger 30",
+        "Position": "109.4,-20.91,46.52",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "1b1a443f-be31-47a1-aaae-20b33e09e851",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "f01862a6-edb7-429f-b0e8-2988aaea5349"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "d34d936c-f996-483d-b3cc-ccd3342b285c"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "76311c5a-0f00-4698-afcb-e63793934000"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "44310a16-91bf-483b-8564-0e0f368ba1ec",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "f01862a6-edb7-429f-b0e8-2988aaea5349",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "d34d936c-f996-483d-b3cc-ccd3342b285c",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "76311c5a-0f00-4698-afcb-e63793934000",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,-20.91,-30.52",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "c4964ce2-5269-4af9-8ea3-120ff98d553a",
+        "__version": 2,
+        "Name": "Passenger 31",
+        "Position": "109.4,21.51,46.52",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "affe9bc3-232a-4b03-b0f9-ddba52d552bd",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "40e2ae06-e8f6-4461-855d-8565eef3bc8b"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "2a468230-d688-4e34-ab80-3c633c68dcb5"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "299aeb71-f17f-40e8-b87e-bc78485ef899"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "f42d7946-2f36-456f-b476-a21f5bda20c1",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "40e2ae06-e8f6-4461-855d-8565eef3bc8b",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "2a468230-d688-4e34-ab80-3c633c68dcb5",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "299aeb71-f17f-40e8-b87e-bc78485ef899",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,21.51,-30.52",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "47797655-36c2-4b69-a806-3c3a94c99174",
+        "__version": 2,
+        "Name": "Passenger 32",
+        "Position": "109.4,37.29,46.52",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "3eb52d2b-aea7-4964-80b6-51613b267a66",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "b2127483-119e-4d51-aabb-f25ddf2fc04e"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "a79f142e-f59e-40cf-842b-a6eed5d31b3d"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "2cb06b6d-de85-4088-87e7-fdc8a3d1869f"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "8a9adb2c-7ca8-4d11-b241-e323ed1aa6e1",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "b2127483-119e-4d51-aabb-f25ddf2fc04e",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "a79f142e-f59e-40cf-842b-a6eed5d31b3d",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "2cb06b6d-de85-4088-87e7-fdc8a3d1869f",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,37.29,-30.52",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      },
+      {
+        "__guid": "b2d9bcf3-4935-4e09-aa49-2fa381ac0a6a",
+        "__version": 2,
+        "Name": "Passenger 33",
+        "Position": "63.59,36.8,31.69",
+        "Rotation": "0,0,1,0",
+        "Scale": "1,1,1",
+        "Enabled": true,
+        "NetworkMode": 2,
+        "NetworkTransmit": true,
+        "Components": [
+          {
+            "__type": "Sandbox.BaseChair",
+            "__guid": "53e0394c-0447-4015-959e-d89fab18643f",
+            "__enabled": true,
+            "Flags": 0,
+            "SeatPosition": {
+              "_type": "gameobject",
+              "go": "46347eeb-00d0-4454-9fdf-52471c51ed71"
+            },
+            "EyePosition": {
+              "_type": "gameobject",
+              "go": "b0aae070-64e2-4e75-bea1-a1bc4661df37"
+            },
+            "ExitPoints": [
+              {
+                "_type": "gameobject",
+                "go": "d10d41e8-b73b-4889-8a4b-dd522a74c11a"
+              },
+              {
+                "_type": "gameobject",
+                "go": "d46c6624-70cd-b931-c128-467511bd42e3"
+              },
+              {
+                "_type": "gameobject",
+                "go": "23626579-1cc4-6f34-b24d-aadef332b0d4"
+              }
+            ],
+            "SitPose": "Chair",
+            "SitHeight": 0.12,
+            "PitchRange": "-80,65",
+            "YawRange": "-125,125",
+            "TooltipTitle": "#eb6282.sit",
+            "TooltipIcon": "event_seat",
+            "AllowWeapons": false
+          },
+          {
+            "__type": "Sandbox.BoxCollider",
+            "__guid": "979388eb-7bb1-4898-aebd-845fd33370da",
+            "__enabled": true,
+            "Flags": 0,
+            "Center": "0,0,1",
+            "Scale": "15,14,5",
+            "Friction": 0.3,
+            "Elasticity": 0
+          }
+        ],
+        "Children": [
+          {
+            "__guid": "46347eeb-00d0-4454-9fdf-52471c51ed71",
+            "__version": 2,
+            "Name": "Anchor",
+            "Position": "2,0,-18",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "b0aae070-64e2-4e75-bea1-a1bc4661df37",
+            "__version": 2,
+            "Name": "Eyes",
+            "Position": "0,0,30",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          },
+          {
+            "__guid": "d10d41e8-b73b-4889-8a4b-dd522a74c11a",
+            "__version": 2,
+            "Name": "Aisle",
+            "Position": "0,36.8,-15.69",
+            "Rotation": "0,0,0,1",
+            "Scale": "1,1,1",
+            "Enabled": true,
+            "NetworkMode": 2,
+            "NetworkTransmit": true,
+            "Components": [],
+            "Children": []
+          }
+        ]
+      }
+    ],
+    "__properties": {
+      "NetworkInterpolation": true,
+      "TimeScale": 1,
+      "WantsSystemScene": true,
+      "Metadata": {},
+      "NavMesh": {
+        "Enabled": false,
+        "IncludeStaticBodies": true,
+        "IncludeKeyframedBodies": true,
+        "EditorAutoUpdate": false,
+        "AgentHeight": 64,
+        "AgentRadius": 16,
+        "AgentStepSize": 18,
+        "AgentMaxSlope": 40,
+        "ExcludedBodies": "",
+        "IncludedBodies": "",
+        "CustomBounds": false
+      }
+    },
+    "__variables": []
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "MenuPath": null,
+  "MenuIcon": null,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

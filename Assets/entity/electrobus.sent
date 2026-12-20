@@ -1,0 +1,16 @@
+{
+  "RequiredMount": null,
+  "IsMountAvailable": true,
+  "PreviewIcon": null,
+  "PreviewModel": null,
+  "Prefab": {
+    "Id": "0759241b-2ad7-408d-ac05-99aa8b2f10cf",
+    "Path": "entity/electrobus.prefab"
+  },
+  "Title": "#eb6282.title",
+  "Description": "#eb6282.desc",
+  "Category": "Vehicle",
+  "Developer": false,
+  "__references": [],
+  "__version": 0
+}
