@@ -24,7 +24,7 @@ jobs:
 
   release:
     needs: test
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.repository == 'verf1x/electrobus'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.repository == 'verf1x/sbox-electrobus'
     runs-on: ubuntu-latest
     permissions:
       contents: write
