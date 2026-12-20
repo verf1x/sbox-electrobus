@@ -1,6 +1,8 @@
 Это электробус.
 This is an electric bus.
 
+[b]Electrobus v{{VERSION}}[/b] · [url=https://github.com/verf1x/electrobus]GitHub[/url] · [url=https://github.com/verf1x/electrobus/releases/tag/v{{VERSION}}]Исходники версии / Release[/url]
+
 [h2]Как поехать[/h2]
 Зажми [b]Q[/b], открой «Сущности» и введи [b]6282[/b] в поиске. Поставь электробус на ровную площадку. Чтобы сесть за руль, подойди снаружи к лобовому стеклу и нажми [b]E[/b]. Чтобы поехать пассажиром, зайди в салон, наведи прицел на свободное кресло и нажми [b]E[/b]. В салоне 33 пассажирских места.
 
@@ -33,3 +35,4 @@ Hold [b]Q[/b] and click the bus icon in the top right corner. Click the current 
 [url=https://sketchfab.com/3d-models/6f3dabb9c1ae4ff0a7188faaa727f182]Электробус «московский транспорт»[/url] — Getera, Sketchfab · [url=https://creativecommons.org/licenses/by/4.0/]CC BY 4.0[/url]
 Для s&box изменены масштаб и материалы, переделана кабина, добавлены подвижные двери, колёса и руль.
 Rescaled for s&box with updated materials, a rebuilt cab, animated doors, wheels and steering wheel.
+
